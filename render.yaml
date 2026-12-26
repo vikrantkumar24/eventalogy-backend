@@ -3,7 +3,6 @@ services:
     name: eventology-backend
     runtime: docker
     plan: free
-    rootDir: eventology_backend
     dockerfilePath: ./Dockerfile
     healthCheckPath: /health
     envVars:
